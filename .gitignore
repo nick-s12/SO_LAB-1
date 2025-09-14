@@ -1,0 +1,20 @@
+# VS Code settings
+.vscode/
+
+# Java build output
+bin/
+out/
+build/
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
