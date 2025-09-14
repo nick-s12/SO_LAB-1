@@ -57,7 +57,9 @@ java -cp build LoadingScreen
 
 ## DEMO
 Când rulezi programul, vei vedea o fereastră mică care arată un mini ecran de încărcare dintr-un joc, schimbând imaginile și completând bara de progres până când ajunge la 100%.
-## TODO: ADAUGA GIF DEMO
+
+![DemoImage](docs/app_demo.gif)
+
 ---
 
 
